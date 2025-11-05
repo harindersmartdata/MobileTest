@@ -15,13 +15,6 @@ A production-grade React Native application that replicates the account registra
 - **Accessibility**: Full accessibility support with screen reader compatibility, proper labels, and color contrast
 - **Phone Formatting**: Auto-formats phone numbers to (XXX) XXX-XXXX format as you type
 
-### Stretch Goal Implemented
-- **🌓 Dark Mode**: 
-  - System-wide dark theme toggle
-  - Theme preference persists across app restarts
-  - Smooth transition between light and dark modes
-  - All screens and components support both themes
-  - Toggle available in Profile screen
 
 ## Prerequisites
 
